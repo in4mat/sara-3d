@@ -64,6 +64,10 @@ Wtedy użyliśmy techniki prosto z prawdziwych studiów animacji 3D (**Studio Fa
 
 Pierwsza próba zostawiła leciutki „cień” starych brwi i zewnętrznego kącika oka — dopiero poszerzenie elipsy maski zatarło ostatni ślad i twarz rozbłysła dokładnie tak, jak w Gwiazdzie Północnej. Ten triumf zamknęliśmy jako **Kamień Milowy v7**.
 
+Ale na tym apetyt wędrowców się nie skończył! W kolejnym podejściu:
+- pokonaliśmy złośliwe kowadło `CUDA 13.0` w Górach Chmury, stawiając obok niego izolowaną kuźnię **`CUDA 12.4.1` (`micromamba`)**, gdzie wszystkie ostrza **`TRELLIS.2-4B`** (`CuMesh`, `o-voxel`, `nvdiffrast`, `flash-attn`) wykuły się bez jednej rysy — zanim odkryliśmy, że w **Bibliotece `Hugging Face`** dwie księgi pomocnicze (`Meta DINOv3` i `BRIA RMBG-2.0`) strzeżone są pieczęcią zgody licencyjnej;
+- nie czekając bezczynnie na pieczęć Meta, wycisnęliśmy z otwartego **`Hunyuan3D-2.1`** absolutne maksimum w trybie **Ultra**: `75` kroków kształtu, **9 widoków `768×768` PBR** (30 kroków malowania) i gęstą siatkę **`220 000` ścian** z projekcją twarzy `4K`, zmniejszając artefakty z tyłu włosów aż 3,5-krotnie — to nasz obecny mistrz, **Kamień Milowy v8**!
+
 ---
 
 ## Rozdział VI · Klątwa Wiedźmy z Doliny Cieni (`EffectComposer`) i Lot Świetlika (`CatmullRomCurve3`)

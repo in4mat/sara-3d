@@ -63,6 +63,10 @@ So we reached for a true 3D animation studio technique (**Studio Face Upgrade 4K
 - Measuring iris, nose, and mouth landmarks to sub-millimeter precision, we projected our North Star portrait directly onto the **`4096×4096`** UV map with automatic skin-tone harmonization.
 - The first pass left a faint ghost of the old outer brow and lash corner — widening the elliptical core mask erased every last trace, and the Princess’s true Disney/Pixar smile shone through. We sealed that triumph as **Milestone v7**.
 
+Still hungry for perfection, we went one step further:
+- We outsmarted the Cloud Peaks’ stubborn `CUDA 13.0` anvil by forging an isolated **`CUDA 12.4.1` (`micromamba`)** workshop where every **`TRELLIS.2-4B`** extension (`CuMesh`, `o-voxel`, `nvdiffrast`, `flash-attn`) compiled cleanly — only to discover two sealed tomes inside the **Library of `Hugging Face`** (`Meta DINOv3` and `BRIA RMBG-2.0`) guarded by license approval.
+- Rather than waiting idle for Meta’s wax seal, we pushed open **`Hunyuan3D-2.1`** into **Ultra mode**: `75` shape steps, **9 native `768×768` PBR views** (`30` paint steps), and a dense **`220,000`-face** mesh paired with our `4K` studio face projection — cutting back-hair artifacts by 3.5× and crowning **Milestone v8** as our new champion!
+
 ---
 
 ## Chapter VI · The Shadow Valley Witch (`EffectComposer`) & the Firefly Arc (`CatmullRomCurve3`)
