@@ -11,6 +11,7 @@ dist-ssr
 # Work media (videos/large images): large personal assets excluded from git.
 # Only section cover placeholders (public/works/covers/) are tracked; host the rest locally or on a CDN.
 public/works/*
+!public/works/*.svg
 !public/works/covers/
 
 # Media compression script log
