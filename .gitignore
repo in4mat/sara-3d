@@ -1,0 +1,23 @@
+# Repo root ignore rules (front-end app rules live in web/.gitignore)
+
+# OS / editor
+.DS_Store
+*.log
+
+# Local tooling and deployment artifacts (may contain local paths/server config)
+.claude/
+deploy/
+
+# Blender automatic backups
+*.blend1
+*.blend2
+
+# Local source photos / raw personal assets (do not push to git)
+assets-src/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example

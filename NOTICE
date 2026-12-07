@@ -1,0 +1,62 @@
+# NOTICE — Provenance, Copyright & What Is / Isn't Covered by MIT
+
+## 1. Provenance (Source History)
+
+This project (`in4mat/sara-3d`) is adapted from the open-source 3D showcase
+template **`dayinji/sen-3d-resume`** by **Sen Zheng (SEN)**:
+
+- Upstream template: <https://github.com/dayinji/sen-3d-resume> (MIT License, source code only)
+- This adaptation: <https://github.com/in4mat/sara-3d> by **in4mat** (2026)
+
+All original personal content and assets of Sen Zheng (SEN) from the upstream
+repository (name, likeness, `me.glb`, `blender/sen.blend`, résumé text, brand
+logos, images, and `ZooopLogo.tsx`) have been removed and replaced.
+
+## 2. What IS Covered by the MIT License (Source Code)
+
+You may learn from, fork, and reuse the **source code** under the terms of
+`LICENSE` (preserving both the upstream copyright notice of Sen Zheng (SEN) and
+the modification copyright notice of in4mat):
+
+- React Three Fiber / Three.js scene setup, `CatmullRomCurve3` camera
+  choreography, lighting, and UI components in `web/src/`
+- Cloudflare Pages Functions & KV visit counter in `functions/api/visits.ts`
+- Build, lint, and deployment configuration (`web/vite.config.ts`,
+  `wrangler.jsonc`, `.github/workflows/ci.yml`)
+
+## 3. What is NOT Covered by MIT (Personal Content — All Rights Reserved)
+
+The following **personal content and custom artistic assets** are
+**© 2026 in4mat, all rights reserved**. They are **not** licensed under MIT and
+may not be reused, redistributed, or repurposed without permission — please
+replace them with your own if you fork this repository:
+
+- **Name, dedication & likeness** — "Sara" / "Księżniczka Ixa" / "Princess Ixa"
+  and the custom 3D character model `web/public/models/me.glb`.
+- **Personal copy & stories** — birthday dedications, fairytale highlights, and
+  bilingual chronicles in `web/src/App.tsx`, `web/src/ui/Resume.tsx`,
+  `web/src/data/works.ts`, and `web/src/content/works/*.md`.
+
+## 4. Third-Party Assets — Verify Original Licenses Before Reuse
+
+- **Fonts** — `web/public/fonts/` Cormorant Upright and Mansalva (Google Fonts,
+  SIL Open Font License 1.1). Keep their OFL notices if you ship them.
+- **`web/public/textures/env.hdr`** — HDR environment map inherited from the
+  upstream template. Confirm the original source's license before reuse.
+
+---
+
+## Podsumowanie (PL)
+
+Ten projekt powstał na bazie kodu szablonu **`dayinji/sen-3d-resume`**
+(autor: Sen Zheng / SEN, licencja MIT na kod źródłowy) i został rozwinięty oraz
+spersonalizowany przez **in4mat** (`in4mat/sara-3d`).
+
+- **Kod źródłowy** (scena 3D, kamera, komponenty UI, licznik Cloudflare KV)
+  jest udostępniany na licencji **MIT** z zachowaniem pełnej historii źródeł
+  i praw obu autorów (szczegóły w `LICENSE`).
+- **Treści osobiste i model 3D** (`web/public/models/me.glb`, dedykacje dla
+  Sary / Księżniczki Ixy oraz baśniowe kroniki w `web/src/content/works/*.md`)
+  są objęte pełnymi prawami autorskimi **© 2026 in4mat — wszelkie prawa
+  zastrzeżone** i **nie** podlegają licencji MIT. Jeśli klonujesz to
+  repozytorium, podmień te materiały na własne.

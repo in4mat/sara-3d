@@ -1,0 +1,12 @@
+{
+  "$schema": "web/node_modules/wrangler/config-schema.json",
+  "name": "sara-3d",
+  "compatibility_date": "2026-12-03",
+  "pages_build_output_dir": "web/dist",
+  "kv_namespaces": [
+    {
+      "binding": "SARA_3D_VISITS",
+      "id": "5b5236a5e0c54c338e98bc444a91500f"
+    }
+  ]
+}
