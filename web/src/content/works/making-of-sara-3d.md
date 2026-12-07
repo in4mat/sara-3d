@@ -14,7 +14,7 @@ Jak to jednak w prawdziwych baśniach o dwóch światach bywa, prosta droga szyb
 
 Wyprawę rozpoczęliśmy w **Twierdzy GitHub**, zamykając prywatny skarbiec `sara-3d` na siedem spustów i spisując w księdze praw `AGENTS.md` przysięgę wędrowców: żadna prywatna fotografia źródłowa nie ma prawa opuścić ukrytej skrzyni `assets-src/`, a przed każdą ważną rozstajną drogą rada rozważa zyski, straty i odwracalność wyboru.
 
-U stóp twierdzy zastukaliśmy do wrót **Kuźni `Vite`**, gdzie mistrzowie **`React`**, **`TypeScript`** oraz **`Three.js` (`React Three Fiber`)** pomogli nam rozebrać starą scenę odziedziczoną po poprzednim wędrowcu (`dayinji/sen-3d-resume`). Wyniesliśmy z sali dawne pamiątki, przelaliśmy nad scenę głęboki lawendowy zmierzch, rozpaliliśmy ciepłe światła galerii i sprowadziliśmy baśniowe kroje pisma (`Mansalva` i `Cormorant Upright`) z delikatną, świetlistą aurą.
+U stóp twierdzy zastukaliśmy do wrót **Kuźni `Vite`**, gdzie mistrzowie **`React`**, **`TypeScript`** oraz **`Three.js` (`React Three Fiber`)** pomogli nam rozebrać starą scenę odziedziczoną po poprzednim wędrowcu (`dayinji/sen-3d-resume`). Wynieśliśmy z sali dawne pamiątki, przelaliśmy nad scenę głęboki lawendowy zmierzch, rozpaliliśmy ciepłe światła galerii i sprowadziliśmy baśniowe kroje pisma (`Mansalva` i `Cormorant Upright`) z delikatną, świetlistą aurą.
 
 ---
 
@@ -32,7 +32,7 @@ Z portretem w sakwie wspięliśmy się wysoko w **Góry Chmury `Google Colab`**,
 
 Góry szybko pokazały pazury:
 - **Zawalona Przełęcz `HTTP 503` i Zerwany Most:** raz po raz na górski trakt spadały wielkie głazy i zrywały wiszący most prowadzący do komnaty najpotężniejszych kryształów mocy — **`NVIDIA A100`** i **`L4`**. Próbowaliśmy wracać co kilkanaście minut, ustawialiśmy magiczne klepsydry (`schedule` / `cron`), pilnowaliśmy sakiewki z jednostkami mocy (`Compute Units`) i zawsze gasiliśmy ognisko natychmiast po pracy, żeby ani jedna iskra mocy nie poszła na marne.
-- **Gołąb do Zamku `Modal`:** w ramach równoległego zadania pobocznego wysłaliśmy gołębia pocztowego aż do odległego **Zamku `Modal`**, gdzie za siedmioma murami **`CUDA 12.4`** drzemie legendarny czteromiliardowy tytan **`TRELLIS.2-4B`**. Próbowaliśmy też wybudzić go na miejscu w Górach Chmury — lecz tamtejsze kowadło **`CUDA 13.0`** odmówiło wykuwania ostrza `CuMesh`, a z Zamku `Modal` odpowiedź strażników wciąż leci przez chmury.
+- **Gołąb do Zamku `Modal`:** w ramach równoległego zadania pobocznego wysłaliśmy gołębia pocztowego aż do odległego **Zamku `Modal`**, gdzie za siedmioma murami **`CUDA 12.4`** drzemie legendarny czteromiliardowy tytan **`TRELLIS.2-4B`**. Próbowaliśmy też wybudzić go na miejscu w Górach Chmury — lecz tamtejsze kowadło **`CUDA 13.0`** odmówiło wykucia ostrza `CuMesh`, a z Zamku `Modal` odpowiedź strażników wciąż leci przez chmury.
 
 ---
 
@@ -61,7 +61,8 @@ Ciało, aksamitna suknia, srebrna koronka, dłonie, szyja i włosy przeskoczyły
 Wtedy użyliśmy techniki prosto z prawdziwych studiów animacji 3D (**Studio Face Upgrade 4K**):
 - na nieprzerwanej siatce 180 tysięcy ścian delikatnie, gładką krzywą Gaussa zbliżyliśmy oczodoły i wysmukliliśmy nasadę nosa (**zero cięć, zero szwów**),
 - zmierzyliśmy co do ułamka milimetra położenie tęczówek, nosa i ust, a następnie rzutowaliśmy naszą wzorcową twarz wprost na mapę **`4096×4096`** z automatycznym dopasowaniem odcienia skóry.
-- Pierwsza próba zostawiła leciutki „duch” starych brwi i zewnętrznego kącika oka — dopiero poszerzenie elipsy maski zatarło ostatni ślad i twarz rozbłysła dokładnie tak, jak w Gwiazdzie Północnej. Ten triumf zamknęliśmy jako **Kamień Milowy v7**.
+
+Pierwsza próba zostawiła leciutki „cień” starych brwi i zewnętrznego kącika oka — dopiero poszerzenie elipsy maski zatarło ostatni ślad i twarz rozbłysła dokładnie tak, jak w Gwiazdzie Północnej. Ten triumf zamknęliśmy jako **Kamień Milowy v7**.
 
 ---
 
