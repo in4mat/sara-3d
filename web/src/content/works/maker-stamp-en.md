@@ -2,7 +2,7 @@
 title: Maker’s Seal — “Tator” a.k.a. in4mat
 banner: /works/cover-quest.svg
 tags: [Idea, Design, Implementation, Struggling, Decisions, Powered by “Tator” a.k.a. in4mat]
-link: https://github.com/in4mat/sara-3d
+link: https://in4mat.github.io
 ---
 
 Behind every showcase experienced in two minutes lie dozens of hours of invisible decisions, dead ends, late-night debugging, and hard-won breakthroughs. This digital birthday card for **Sara (Princess Ixa)** is both a heartfelt gift and a personal engineering & creative calling card.

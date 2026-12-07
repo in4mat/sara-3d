@@ -56,8 +56,8 @@ sara-3d/
 
 - **Szablon bazowy:** adaptacja kodu open-source [`dayinji/sen-3d-resume`](https://github.com/dayinji/sen-3d-resume) (Sen Zheng / SEN, licencja MIT na kod). Wszystkie prywatne zasoby autora szablonu zostały usunięte i zastąpione własnymi.
 - **Kod źródłowy:** licencja **MIT** — szczegóły w [`LICENSE`](LICENSE).
-- **Treści osobiste i model 3D:** `© 2026 „Tator” a.k.a. in4mat`, wszelkie prawa zastrzeżone (**wyłączone z MIT**) — szczegóły w [`NOTICE`](NOTICE).
+- **Treści osobiste i model 3D:** `© 2026 „Tator” aka in4mat`, wszelkie prawa zastrzeżone (**wyłączone z MIT**) — szczegóły w [`NOTICE`](NOTICE).
 
 ---
 
-*Idea · Design · Struggling · Decisions · Implementation — inspired, crafted & powered by **„Tator” a.k.a. in4mat** ✨*
+*Idea · Design · Struggling · Decisions · Implementation — inspired, crafted & powered by **„Tator” aka in4mat** ✨*

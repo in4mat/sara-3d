@@ -76,10 +76,10 @@ export const WORKS: Record<Lang, WorksLang> = {
         items: [
           { name: 'Cyfrowa Laurka dla Księżniczki Ixy', meta: 'Życzenia · 2026', slug: 'birthday-card-ixa' },
           { name: 'Wyprawa przez Krainę Zer i Jedynek', meta: 'Opowieść zza kulis · 2026', slug: 'making-of-sara-3d' },
-          { name: 'Pieczęć Twórcy — „Tator” a.k.a. in4mat', meta: 'Wizytówka · 2026', slug: 'maker-stamp' },
+          { name: 'Pieczęć Twórcy — „Tator” aka in4mat', meta: 'Wizytówka · 2026', slug: 'maker-stamp' },
         ],
-        awards: ['Edycja Urodzinowa 2026', 'Kamień Milowy v8', '„Tator” a.k.a. in4mat'],
-        footer: 'Idea, projekt, zmagania i wykonanie: „Tator” a.k.a. in4mat · dla Sary (Księżniczki Ixy)',
+        awards: ['Edycja Urodzinowa 2026', 'Kamień Milowy v8', '„Tator” aka in4mat'],
+        footer: 'Idea, projekt, zmagania i wykonanie: „Tator” aka in4mat · dla Sary (Księżniczki Ixy)',
       },
     ],
   },

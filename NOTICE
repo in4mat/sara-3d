@@ -50,13 +50,13 @@ replace them with your own if you fork this repository:
 
 Ten projekt powstał na bazie kodu szablonu **`dayinji/sen-3d-resume`**
 (autor: Sen Zheng / SEN, licencja MIT na kod źródłowy) i został rozwinięty oraz
-spersonalizowany przez **„Tator” a.k.a. in4mat** (`in4mat/sara-3d`).
+spersonalizowany przez **„Tator” aka in4mat** (`in4mat/sara-3d`).
 
 - **Kod źródłowy** (scena 3D, kamera, komponenty UI, licznik Cloudflare KV)
   jest udostępniany na licencji **MIT** z zachowaniem pełnej historii źródeł
   i praw obu autorów (szczegóły w `LICENSE`).
 - **Treści osobiste i model 3D** (`web/public/models/me.glb`, dedykacje dla
   Sary / Księżniczki Ixy oraz baśniowe kroniki w `web/src/content/works/*.md`)
-  są objęte pełnymi prawami autorskimi **© 2026 „Tator” a.k.a. in4mat — wszelkie prawa
+  są objęte pełnymi prawami autorskimi **© 2026 „Tator” aka in4mat — wszelkie prawa
   zastrzeżone** i **nie** podlegają licencji MIT. Jeśli klonujesz to
   repozytorium, podmień te materiały na własne.

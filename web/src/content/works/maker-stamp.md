@@ -1,8 +1,8 @@
 ---
-title: Pieczęć Twórcy — „Tator” a.k.a. in4mat
+title: Pieczęć Twórcy — „Tator” aka in4mat
 banner: /works/cover-quest.svg
-tags: [Idea, Design, Implementation, Struggling, Decisions, Powered by „Tator” a.k.a. in4mat]
-link: https://github.com/in4mat/sara-3d
+tags: [Idea, Design, Implementation, Struggling, Decisions, Powered by „Tator” aka in4mat]
+link: https://in4mat.github.io
 ---
 
 Za każdą stroną, którą ogląda się przez dwie minuty, stoją dziesiątki godzin niewidzialnych decyzji, prób, potknięć i małych zwycięstw. Ta cyfrowa laurka dla **Sary (Księżniczki Ixy)** jest jednocześnie osobistym prezentem i autorską wizytówką inżyniersko-kreatywną.
@@ -19,4 +19,4 @@ Za każdą stroną, którą ogląda się przez dwie minuty, stoją dziesiątki g
 Silnik sceny został zaczerpnięty i rozwinięty na bazie otwartego szablonu **`dayinji/sen-3d-resume`** (licencja `MIT` na kod źródłowy). Cała koncepcja, aranżacja wizualna, model 3D, treści, kamera, licznik Cloudflare KV oraz pełna realizacja są autorskim dziełem:
 
 > **Idea · Design · Struggling · Decisions · Implementation**  
-> *Inspired, crafted & powered by* **„Tator” a.k.a. in4mat** ✨
+> *Inspired, crafted & powered by* **„Tator” aka in4mat** ✨

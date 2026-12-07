@@ -96,4 +96,4 @@ Tak właśnie, przez lustro-portal, zawalone przełęcze, ślepe zaułki i nocne
 
 ---
 
-*Idea · Design · Struggling · Decisions · Implementation — inspired & powered by **„Tator” a.k.a. in4mat**.*
+*Idea · Design · Struggling · Decisions · Implementation — inspired & powered by **„Tator” aka in4mat**.*
