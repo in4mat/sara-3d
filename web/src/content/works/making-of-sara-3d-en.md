@@ -1,4 +1,8 @@
-# Quest through the Realm of Zeros and Ones
+---
+title: Quest through the Realm of Zeros and Ones
+banner: /works/cover-quest.svg
+tags: [React Three Fiber, Hunyuan3D-2.1, 4K PBR, Cloudflare Pages, KV]
+---
 
 Once upon a time — on a quiet evening when the idea of a birthday gift for **Sara (Princess Ixa)** first sparked — we stepped up to a **shimmering violet mirror portal** straight out of *Equestria Girls* and ventured deep into the **Realm flowing with Zeros and Ones**.
 
@@ -66,6 +70,7 @@ So we reached for a true 3D animation studio technique (**Studio Face Upgrade 4K
 Still hungry for perfection, we went one step further:
 - We outsmarted the Cloud Peaks’ stubborn `CUDA 13.0` anvil by forging an isolated **`CUDA 12.4.1` (`micromamba`)** workshop where every **`TRELLIS.2-4B`** extension (`CuMesh`, `o-voxel`, `nvdiffrast`, `flash-attn`) compiled cleanly — only to discover two sealed tomes inside the **Library of `Hugging Face`** (`Meta DINOv3` and `BRIA RMBG-2.0`) guarded by license approval.
 - Rather than waiting idle for Meta’s wax seal, we pushed open **`Hunyuan3D-2.1`** into **Ultra mode**: `75` shape steps, **9 native `768×768` PBR views** (`30` paint steps), and a dense **`220,000`-face** mesh paired with our `4K` studio face projection — cutting back-hair artifacts by 3.5× and crowning **Milestone v8** as our new champion!
+- When word finally arrived from the `Hugging Face` Library that Meta’s keepers had declined the `DINOv3` seal, we still summoned Microsoft’s completely open challenger — **`TRELLIS-image-large`** (powered by ungated `DINOv2`) — for a fair arena test. At first it stepped onto the stage as a **pitch-black silhouette** (exported with `metallicFactor=1.0` and no roughness map!). Once dispelled, it faced **Milestone v8 (`Hunyuan3D-2.1 Ultra 220k`)** head-to-head — and our champion won by a first-round knockout!
 
 ---
 

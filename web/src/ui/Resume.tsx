@@ -33,10 +33,10 @@ const HIGHLIGHTS: Record<Lang, { title: string; entries: HighlightEntry[] }> = {
       },
       {
         period: '03',
-        place: 'Królowa Ostrzy',
-        role: 'StarCraft · Gwiezdny wymiar',
+        place: 'Królowa Ostrzy i Gwiezdna Mapa',
+        role: 'StarCraft & StarCraft II · Warframe',
         points: [
-          'Numer jeden to StarCraft i legendarna Królowa Ostrzy — bo prawdziwa księżniczka z krainy czarów potrafi olśniewać w królewskim fiolecie i jednym ruchem rządzić całym sektorem.',
+          'W StarCraft i StarCraft II rządzisz sektorem u boku legendarnej Królowej Ostrzy, a w Warframe przemierzasz planety i księżyce Układu Origin, misja po misji zapełniając każdy slot — bo prawdziwa księżniczka potrafi olśniewać w królewskim fiolecie i dowodzić całą galaktyką.',
         ],
       },
     ],
@@ -62,10 +62,10 @@ const HIGHLIGHTS: Record<Lang, { title: string; entries: HighlightEntry[] }> = {
       },
       {
         period: '03',
-        place: 'Queen of Blades',
-        role: 'StarCraft · Starlit Realm',
+        place: 'Queen of Blades & Star Chart',
+        role: 'StarCraft & StarCraft II · Warframe',
         points: [
-          'All-time favorite: StarCraft and the iconic Queen of Blades — proving a wonderland princess can shimmer in royal violet and command an entire star sector.',
+          'In StarCraft and StarCraft II you command the sector alongside the legendary Queen of Blades, while in Warframe you chart planets and moons across the Origin System, mission by mission filling every slot — proving a wonderland princess can shimmer in royal violet and rule an entire galaxy.',
         ],
       },
     ],

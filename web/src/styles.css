@@ -883,40 +883,64 @@ canvas {
   will-change: transform;
 }
 
-/* Full-height section card: number + title + work list, pinned to a consistent top baseline */
+/* Full-height section card: enchanted royal-velvet fairytale birthday card */
 .wk-card {
+  position: relative;
   flex: none;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: clamp(26px, 5vh, 56px);
+  gap: clamp(24px, 4.5vh, 48px);
   width: var(--wk-card-w);
   height: 100%;
-  padding: clamp(56px, 11vh, 132px) clamp(40px, 5vw, 76px) clamp(40px, 7vh, 80px);
-  /* Square corners separated by a left hairline border */
+  padding: clamp(56px, 10vh, 120px) clamp(40px, 5vw, 76px) clamp(40px, 7vh, 80px);
   border: none;
-  border-left: 1px solid var(--line);
-  /* Opaque surface (no backdrop-filter) to keep horizontal scrolling smooth */
-  background: rgba(13, 17, 25, 0.66);
+  border-left: 1px solid rgba(233, 200, 255, 0.22);
+  /* Rich royal-amethyst gradient (no backdrop-filter to keep horizontal scroll silky) */
+  background: radial-gradient(
+    115% 88% at 18% 12%,
+    rgba(88, 44, 148, 0.36) 0%,
+    rgba(23, 14, 42, 0.88) 54%,
+    rgba(14, 9, 27, 0.94) 100%
+  );
   color: var(--ink);
   text-align: left;
 }
+.wk-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(242, 200, 121, 0.55) 35%,
+    rgba(233, 200, 255, 0.7) 65%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
 .wk-card:last-child {
-  border-right: 1px solid var(--line);
+  border-right: 1px solid rgba(233, 200, 255, 0.22);
 }
 
-/* Right-aligned cover image inset within the card */
+/* Right-aligned enchanted SVG crest cover inset within the card */
 .wk-card-cover {
   position: relative;
   flex: none;
   align-self: flex-end;
-  width: clamp(160px, 22vw, 240px);
-  margin-right: clamp(12px, 6%, 80px);
+  width: clamp(190px, 24vw, 270px);
+  margin-right: clamp(12px, 5%, 64px);
   aspect-ratio: 3 / 2;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
-  border: 1px solid var(--line);
-  background: #1c1629;
+  border: 1px solid rgba(242, 200, 121, 0.38);
+  background: #180f2b;
+  box-shadow:
+    0 16px 42px rgba(8, 4, 18, 0.55),
+    0 0 28px rgba(233, 200, 255, 0.16);
 }
 .wk-card-cover img {
   width: 100%;
@@ -929,7 +953,7 @@ canvas {
   inset: 0;
   display: grid;
   place-items: center;
-  background: radial-gradient(120% 120% at 30% 25%, rgba(48, 55, 60, 0.5), rgba(29, 33, 36, 0.98));
+  background: radial-gradient(120% 120% at 30% 25%, rgba(92, 46, 152, 0.55), rgba(20, 12, 36, 0.98));
 }
 .wk-card-cover-no {
   font-family: 'Cormorant Upright', 'Inter', serif;
@@ -959,13 +983,16 @@ canvas {
   line-height: 1.08;
   letter-spacing: 0.01em;
   color: var(--ink);
+  text-shadow:
+    0 2px 20px rgba(233, 200, 255, 0.28),
+    0 1px 6px rgba(14, 8, 28, 0.8);
 }
 .wk-card-tagline {
   display: block;
   margin-top: 0.7em;
   font-size: clamp(14px, 1.35vw, 17px);
-  letter-spacing: 0.06em;
-  color: var(--muted);
+  letter-spacing: 0.08em;
+  color: rgba(242, 200, 121, 0.86);
 }
 
 /* Card work list (no internal scroll so wheel input stays dedicated to horizontal travel) */
@@ -1058,16 +1085,26 @@ canvas {
 }
 
 .wk-line-name {
-  font-size: clamp(16px, 1.6vw, 21px);
-  font-weight: 400;
-  line-height: 1.38;
+  font-family: 'Cormorant Upright', 'Inter', serif;
+  font-size: clamp(19px, 1.85vw, 24px);
+  font-weight: 600;
+  line-height: 1.35;
   letter-spacing: 0.01em;
-  color: rgba(244, 241, 234, 0.94);
-  transition: color 0.2s ease;
+  color: rgba(248, 244, 255, 0.95);
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+.wk-line-name::before {
+  content: '✦ ';
+  color: #f2c879;
+  font-size: 0.78em;
+  margin-right: 0.32em;
+  opacity: 0.85;
+  text-shadow: 0 0 8px rgba(242, 200, 121, 0.55);
 }
 .wk-line-btn:hover .wk-line-name,
 .wk-line-btn:focus-visible .wk-line-name {
-  color: #e9c8ff;
+  color: #f5d8ff;
+  text-shadow: 0 0 14px rgba(233, 200, 255, 0.45);
 }
 
 /* Right-side metadata: views (warm accent) + muted tags */
@@ -1157,16 +1194,18 @@ canvas {
   position: fixed;
   inset: clamp(16px, 5vh, 56px) clamp(16px, 6vw, 120px);
   z-index: 70;
-  /* Deep slate-charcoal modal surface (#1c1629) */
-  background: rgba(29, 33, 36, 0.98);
-  border: 1px solid var(--line);
-  border-radius: 20px;
+  /* Enchanted midnight-amethyst birthday card surface */
+  background: linear-gradient(180deg, rgba(28, 17, 48, 0.98) 0%, rgba(16, 10, 30, 0.99) 100%);
+  border: 1px solid rgba(233, 200, 255, 0.26);
+  border-radius: 22px;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  box-shadow: 0 50px 140px rgba(0, 0, 0, 0.6);
+  box-shadow:
+    0 50px 140px rgba(0, 0, 0, 0.68),
+    0 0 48px rgba(180, 116, 240, 0.16);
   /* Subtle scrollbar (Firefox) */
   scrollbar-width: thin;
-  scrollbar-color: rgba(244, 241, 234, 0.16) transparent;
+  scrollbar-color: rgba(233, 200, 255, 0.24) transparent;
 }
 /* Subtle scrollbar (WebKit): thin, transparent track, translucent thumb */
 .wk-detail::-webkit-scrollbar {
@@ -1212,8 +1251,9 @@ canvas {
 /* Top banner image; falls back to muted dark-green gradient + ghost title */
 .wk-detail-banner {
   position: relative;
-  height: clamp(180px, 42vh, 460px);
-  background: #1c1629;
+  height: clamp(180px, 34vh, 340px);
+  background: #180f2b;
+  overflow: hidden;
 }
 .wk-detail-banner img {
   width: 100%;
@@ -1224,16 +1264,23 @@ canvas {
 .wk-detail-banner.is-ph {
   display: grid;
   place-items: center;
-  padding: 6vh 8vw;
-  background: radial-gradient(120% 120% at 30% 20%, rgba(48, 55, 60, 0.5), rgba(29, 33, 36, 0.98));
+  padding: 5vh 8vw;
+  background: radial-gradient(
+    115% 115% at 35% 22%,
+    rgba(98, 48, 162, 0.52) 0%,
+    rgba(30, 17, 54, 0.96) 62%,
+    rgba(16, 10, 30, 0.99) 100%
+  );
+  border-bottom: 1px solid rgba(242, 200, 121, 0.22);
 }
 .wk-detail-ph-text {
   font-family: 'Cormorant Upright', 'Inter', serif;
-  font-size: clamp(28px, 5vw, 72px);
+  font-size: clamp(28px, 4.6vw, 64px);
   font-weight: 600;
   line-height: 1.1;
   text-align: center;
-  color: rgba(244, 241, 234, 0.16);
+  color: rgba(242, 200, 121, 0.28);
+  text-shadow: 0 0 28px rgba(233, 200, 255, 0.22);
   letter-spacing: 0.02em;
 }
 

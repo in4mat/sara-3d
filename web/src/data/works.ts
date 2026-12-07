@@ -1,5 +1,5 @@
-// Bilingual gallery / future projects data (PL / EN).
-// Pure data-driven: Sara can add her own sections, works, and markdown details anytime.
+// Bilingual gallery & digital birthday card data (PL / EN).
+// Pure data-driven: every item maps to a rich bilingual Markdown chapter in src/content/works/.
 
 import type { Lang } from '../App'
 
@@ -43,83 +43,92 @@ export interface WorksLang {
 
 export const WORKS: Record<Lang, WorksLang> = {
   pl: {
-    title: 'Twoja przestrzeń',
+    title: 'Księga Księżniczki Ixy',
     closeLabel: 'Wróć',
     openLabel: 'Otwórz',
     hint: 'Przewijaj dalej',
-    awardsLabel: 'Wyróżnienia',
+    awardsLabel: 'Klejnoty harmonii',
     visitLabel: 'Odwiedź',
-    detailPlaceholder: 'Tutaj możesz dodać własny opis, zdjęcia lub wideo — wystarczy plik Markdown w src/content/works/.',
-    phImageLabel: 'Miejsce na zdjęcie / wideo',
+    detailPlaceholder: 'Tutaj możesz dopisać własny rozdział, zdjęcia lub wspomnienia.',
+    phImageLabel: 'Miejsce na wspomnienie',
     phButtonLabel: 'Opcjonalny link',
-    countLabel: (n) => `${n} pozycji`,
+    countLabel: (n) => `${n} rozdziałów`,
     sections: [
       {
         id: 'moments',
         no: '01',
         title: 'Ulubione światy',
-        tagline: 'StarCraft · Zagadki · Koty',
+        tagline: 'StarCraft & II · Warframe · Łamigłówki · Koty · Equestria Girls',
         items: [
-          { name: 'StarCraft — Królowa Ostrzy', meta: 'Ulubiona gra', slug: 'starcraft-kerrigan' },
-          { name: 'Łamigłówki i gry logiczne', meta: 'Strategia', slug: 'puzzles-logic' },
-          { name: 'Kocie towarzystwo', meta: 'Ulubione', slug: 'cats-vibe' },
+          { name: 'StarCraft i StarCraft II — Królowa Ostrzy', meta: 'Sektor Koprulu', slug: 'starcraft-kerrigan' },
+          { name: 'Warframe — Misje wśród Planet i Księżyców', meta: 'Układ Origin', slug: 'warframe-origin' },
+          { name: 'Łamigłówki, Zagadki i Lustro Harmonii', meta: 'Strategia · Equestria Girls', slug: 'puzzles-logic' },
+          { name: 'Kocie Towarzystwo i Mrucząca Magia', meta: 'Ulubione', slug: 'cats-vibe' },
         ],
-        footer: 'Dla Sary · Księżniczka Ixa — miejsce na Twoje ulubione kadry i notatki',
+        awards: ['Królowa Ostrzy', 'Mistrzyni Układu Origin', 'Czarodziejka Zagadek'],
+        footer: 'Kliknij dowolny rozdział, żeby otworzyć poświęconą mu kartę z księgi',
       },
       {
         id: 'future',
         no: '02',
-        title: 'Projekty i kulisy',
-        tagline: 'Jak to powstało · Plany',
+        title: 'Cyfrowa laurka i kulisy',
+        tagline: 'Życzenia urodzinowe · Opowieść zza kulis',
         items: [
+          { name: 'Cyfrowa Laurka dla Księżniczki Ixy', meta: 'Życzenia · 2026', slug: 'birthday-card-ixa' },
           { name: 'Wyprawa przez Krainę Zer i Jedynek', meta: 'Opowieść zza kulis · 2026', slug: 'making-of-sara-3d' },
-          { name: 'Kolejne pomysły', meta: 'W planach', slug: 'project-2' },
         ],
-        footer: 'Otwórz „Wyprawę przez Krainę Zer i Jedynek”, żeby przeczytać baśniową (i prawdziwą!) historię tej przygody',
+        awards: ['Edycja Urodzinowa 2026', 'Kamień Milowy v8'],
+        footer: 'Otwórz „Cyfrową Laurkę” albo przeczytaj pełną, dwuwarstwową opowieść zza kulis',
       },
     ],
   },
   en: {
-    title: 'Your Space',
+    title: 'Princess Ixa’s Storybook',
     closeLabel: 'Back',
     openLabel: 'Explore',
     hint: 'Keep scrolling',
-    awardsLabel: 'Highlights',
+    awardsLabel: 'Elements of Harmony',
     visitLabel: 'Visit',
-    detailPlaceholder: 'Add your own story, photos, or videos here — just drop a Markdown file into src/content/works/.',
-    phImageLabel: 'Photo / Video slot',
+    detailPlaceholder: 'You can add your own chapter, photos, or memories here anytime.',
+    phImageLabel: 'Memory slot',
     phButtonLabel: 'Optional link',
-    countLabel: (n) => `${n} items`,
+    countLabel: (n) => `${n} chapters`,
     sections: [
       {
         id: 'moments',
         no: '01',
         title: 'Favorite Worlds',
-        tagline: 'StarCraft · Puzzles · Cats',
+        tagline: 'StarCraft & II · Warframe · Puzzles · Cats · Equestria Girls',
         items: [
-          { name: 'StarCraft — Queen of Blades', meta: 'All-time favorite', slug: 'starcraft-kerrigan' },
-          { name: 'Puzzles & Logic Games', meta: 'Strategy', slug: 'puzzles-logic' },
-          { name: 'Cozy Cat Energy', meta: 'Favorites', slug: 'cats-vibe' },
+          { name: 'StarCraft & StarCraft II — Queen of Blades', meta: 'Koprulu Sector', slug: 'starcraft-kerrigan-en' },
+          { name: 'Warframe — Missions Across Planets & Moons', meta: 'Origin System', slug: 'warframe-origin-en' },
+          { name: 'Puzzles, Logic Games & Mirror of Harmony', meta: 'Strategy · Equestria Girls', slug: 'puzzles-logic-en' },
+          { name: 'Cozy Cat Energy & Purring Magic', meta: 'Favorites', slug: 'cats-vibe-en' },
         ],
-        footer: 'For Sara · Princess Ixa — space for your favorite snapshots and notes',
+        awards: ['Queen of Blades', 'Master of Origin System', 'Riddle Sorceress'],
+        footer: 'Open any chapter to read its dedicated page from the storybook',
       },
       {
         id: 'future',
         no: '02',
-        title: 'Projects & Making Of',
-        tagline: 'Behind the Scenes · Next',
+        title: 'Digital Birthday Card & Making Of',
+        tagline: 'Birthday Wishes · Behind the Scenes',
         items: [
+          { name: 'Digital Birthday Card for Princess Ixa', meta: 'Wishes · 2026', slug: 'birthday-card-ixa-en' },
           { name: 'Quest through the Realm of Zeros and Ones', meta: 'Behind-the-Scenes Tale · 2026', slug: 'making-of-sara-3d-en' },
-          { name: 'Next ideas', meta: 'Upcoming', slug: 'project-2' },
         ],
-        footer: 'Open “Quest through the Realm of Zeros and Ones” to read the fairytale (and true!) story of how it was forged',
+        awards: ['Birthday Edition 2026', 'Milestone v8'],
+        footer: 'Open the “Digital Birthday Card” or read the full two-layer behind-the-scenes tale',
       },
     ],
   },
 }
 
-// Optional section cover images (falls back to an elegant numbered gradient when absent).
-export const SECTION_COVERS: Record<string, string> = {}
+// Bespoke fairytale SVG crest covers engineered with computed geometry.
+export const SECTION_COVERS: Record<string, string> = {
+  moments: '/works/cover-worlds.svg',
+  future: '/works/cover-quest.svg',
+}
 
 export function sectionCount(section: WorkSection): number {
   if (section.items) return section.items.length

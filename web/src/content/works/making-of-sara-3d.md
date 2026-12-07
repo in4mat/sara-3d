@@ -1,4 +1,8 @@
-# Wyprawa przez Krainę Zer i Jedynek
+---
+title: Wyprawa przez Krainę Zer i Jedynek
+banner: /works/cover-quest.svg
+tags: [React Three Fiber, Hunyuan3D-2.1, 4K PBR, Cloudflare Pages, KV]
+---
 
 Dawno, dawno temu — a dokładnie pewnego wieczoru, gdy narodził się pomysł na urodzinowy dar dla **Sary (Księżniczki Ixy)** — stanęliśmy przed **fioletowym lustrem-portalem** rodem z *Equestria Girls* i ruszyliśmy w głąb **Krainy płynącej zerami i jedynkami**.
 
@@ -67,6 +71,7 @@ Pierwsza próba zostawiła leciutki „cień” starych brwi i zewnętrznego ką
 Ale na tym apetyt wędrowców się nie skończył! W kolejnym podejściu:
 - pokonaliśmy złośliwe kowadło `CUDA 13.0` w Górach Chmury, stawiając obok niego izolowaną kuźnię **`CUDA 12.4.1` (`micromamba`)**, gdzie wszystkie ostrza **`TRELLIS.2-4B`** (`CuMesh`, `o-voxel`, `nvdiffrast`, `flash-attn`) wykuły się bez jednej rysy — zanim odkryliśmy, że w **Bibliotece `Hugging Face`** dwie księgi pomocnicze (`Meta DINOv3` i `BRIA RMBG-2.0`) strzeżone są pieczęcią zgody licencyjnej;
 - nie czekając bezczynnie na pieczęć Meta, wycisnęliśmy z otwartego **`Hunyuan3D-2.1`** absolutne maksimum w trybie **Ultra**: `75` kroków kształtu, **9 widoków `768×768` PBR** (30 kroków malowania) i gęstą siatkę **`220 000` ścian** z projekcją twarzy `4K`, zmniejszając artefakty z tyłu włosów aż 3,5-krotnie — to nasz obecny mistrz, **Kamień Milowy v8**!
+- gdy w końcu z Biblioteki `Hugging Face` przyszła wiadomość, że strażnicy Meta odrzucili prośbę o pieczęć `DINOv3`, rzuciliśmy jeszcze na arenę całkowicie otwartego rywala Microsoftu — **`TRELLIS-image-large`** (na otwartym `DINOv2`). W pierwszym momencie pojawił się na scenie jako... **smoliście czarny cień** (bo wyszedł z kuźni z lustrzanym `metallicFactor=1.0` bez mapy chropowatości!). Po szybkim odczarowaniu materiału stanął do uczciwego pojedynku 1:1 — i nasz **Kamień Milowy v8 (`Hunyuan3D-2.1 Ultra 220k`)** wygrał ten pojedynek przez nokaut w pierwszej rundzie!
 
 ---
 
