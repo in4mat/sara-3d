@@ -92,3 +92,7 @@ Before opening the crystal gates to the world, we cleared the final three trials
 - **`tsc` + `eslint` + `vite build`** closed with `0` errors and `0` warnings, and **`Cloudflare Pages`** opened a clean harbor at **`sara-3d.pages.dev`**.
 
 And so — through a mirror portal, rockslides, dead ends, and late-night breakthroughs — **Princess Ixa’s** 3D realm came alive, with open pages left for the next chapters Sara herself will write. ✨
+
+---
+
+*Idea · Design · Struggling · Decisions · Implementation — inspired & powered by **“Tator” a.k.a. in4mat**.*

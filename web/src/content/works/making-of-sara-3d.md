@@ -93,3 +93,7 @@ Zanim kryształowe wrota mogły otworzyć się na świat, przeszliśmy ostatnie 
 - Test **`tsc` + `eslint` + `vite build`** zamknął się wynikiem `0` błędów i `0` ostrzeżeń, a **`Cloudflare Pages`** otworzyło czysty port pod adresem **`sara-3d.pages.dev`**.
 
 Tak właśnie, przez lustro-portal, zawalone przełęcze, ślepe zaułki i nocne błyski inspiracji, powstał świat **Księżniczki Ixy** — gotowy na kolejne rozdziały, które dopisze już sama Sara. ✨
+
+---
+
+*Idea · Design · Struggling · Decisions · Implementation — inspired & powered by **„Tator” a.k.a. in4mat**.*

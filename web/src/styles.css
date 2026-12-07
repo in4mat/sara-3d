@@ -247,7 +247,7 @@ canvas {
   text-align: right;
 }
 .hm-bl {
-  bottom: calc(var(--m) + 16px);
+  bottom: calc(var(--m) + 54px);
   left: calc(var(--m) + 20px);
 }
 .hm-right {
@@ -373,6 +373,73 @@ canvas {
   color: #e9c8ff;
   font-size: 13px;
   text-shadow: 0 0 8px rgba(233, 200, 255, 0.85);
+}
+
+/* ---------- Bottom-left maker's signature seal ("Tator" a.k.a. in4mat) ---------- */
+.maker-seal {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font-family: 'Cormorant Upright', 'Inter', serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(248, 244, 255, 0.88);
+  text-decoration: none;
+  background: rgba(22, 16, 36, 0.72);
+  border: 1px solid rgba(242, 200, 121, 0.28);
+  border-radius: 999px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 18px rgba(12, 8, 22, 0.45);
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.maker-seal:hover,
+.maker-seal:focus-visible {
+  color: #fff6e0;
+  background: rgba(34, 22, 58, 0.9);
+  border-color: rgba(242, 200, 121, 0.65);
+  transform: translateY(-1px);
+  outline: none;
+}
+
+.maker-seal-star {
+  color: #f2c879;
+  font-size: 13px;
+  text-shadow: 0 0 8px rgba(242, 200, 121, 0.8);
+}
+
+.maker-seal-role {
+  color: rgba(233, 200, 255, 0.78);
+  font-weight: 500;
+}
+
+.maker-seal-name {
+  color: #fff4d6;
+}
+
+@media (max-width: 640px) {
+  .maker-seal {
+    bottom: 14px;
+    left: 14px;
+    padding: 5px 11px;
+    font-size: 14px;
+  }
+  .maker-seal-role {
+    display: none;
+  }
+  .travelers-badge {
+    bottom: 14px;
+    right: 14px;
+    padding: 5px 11px;
+    font-size: 14px;
+  }
 }
 
 /* ---------- Résumé timeline ---------- */

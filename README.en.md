@@ -37,4 +37,8 @@ npx wrangler pages deploy web/dist --project-name sara-3d --branch main
 
 - **Upstream Template:** adapted from [`dayinji/sen-3d-resume`](https://github.com/dayinji/sen-3d-resume) by Sen Zheng (SEN) under the MIT License (source code only). All upstream personal assets have been removed and replaced.
 - **Source Code:** **MIT License** — see [`LICENSE`](LICENSE).
-- **Personal Content & 3D Model:** `© 2026 in4mat`, all rights reserved (**not covered by MIT**) — see [`NOTICE`](NOTICE).
+- **Personal Content & 3D Model:** `© 2026 “Tator” a.k.a. in4mat`, all rights reserved (**not covered by MIT**) — see [`NOTICE`](NOTICE).
+
+---
+
+*Idea · Design · Struggling · Decisions · Implementation — inspired, crafted & powered by **“Tator” a.k.a. in4mat** ✨*

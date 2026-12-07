@@ -8,6 +8,7 @@ import Resume from './ui/Resume'
 import Works from './ui/Works'
 import LoadingScreen from './ui/LoadingScreen'
 import TravelersBadge from './ui/TravelersBadge'
+import MakerSeal from './ui/MakerSeal'
 import { useStore } from './store'
 
 function Backdrop() {
@@ -172,7 +173,10 @@ export default function App() {
       {/* Language toggle (PL / EN) */}
       <LangToggle lang={lang} onToggle={() => setLang((l) => (l === 'en' ? 'pl' : 'en'))} />
 
-      {/* Subtle fairytale visit counter (Wędrowcy / Travelers) */}
+      {/* Subtle maker's signature stamp (bottom-left) */}
+      <MakerSeal lang={lang} />
+
+      {/* Subtle fairytale visit counter (Wędrowcy / Travelers, bottom-right) */}
       <TravelersBadge lang={lang} />
 
       {/* Hero decorative chrome: hairline frame, corner marks, metadata (fades on scroll) */}

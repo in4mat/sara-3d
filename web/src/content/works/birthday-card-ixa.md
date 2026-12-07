@@ -15,3 +15,5 @@ ta mała trójwymiarowa kraina powstała specjalnie dla Ciebie jako **cyfrowa la
 - **I samych pięknych rozdziałów**, które dopiero przed Tobą — bo najlepsze dopiero się zaczyna!
 
 > Wszystkiego najpiękniejszego z okazji urodzin, Księżniczko Ixo! Niech każdy dzień tego roku świeci Twoim własnym królewskim fioletem i złotem. ✨💜
+>
+> *— z serca, „Tator” a.k.a. in4mat*

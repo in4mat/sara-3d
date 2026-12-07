@@ -6,7 +6,7 @@ This project (`in4mat/sara-3d`) is adapted from the open-source 3D showcase
 template **`dayinji/sen-3d-resume`** by **Sen Zheng (SEN)**:
 
 - Upstream template: <https://github.com/dayinji/sen-3d-resume> (MIT License, source code only)
-- This adaptation: <https://github.com/in4mat/sara-3d> by **in4mat** (2026)
+- This adaptation: <https://github.com/in4mat/sara-3d> by **"Tator" a.k.a. in4mat** (2026)
 
 All original personal content and assets of Sen Zheng (SEN) from the upstream
 repository (name, likeness, `me.glb`, `blender/sen.blend`, résumé text, brand
@@ -27,7 +27,7 @@ the modification copyright notice of in4mat):
 ## 3. What is NOT Covered by MIT (Personal Content — All Rights Reserved)
 
 The following **personal content and custom artistic assets** are
-**© 2026 in4mat, all rights reserved**. They are **not** licensed under MIT and
+**© 2026 "Tator" a.k.a. in4mat, all rights reserved**. They are **not** licensed under MIT and
 may not be reused, redistributed, or repurposed without permission — please
 replace them with your own if you fork this repository:
 
@@ -50,13 +50,13 @@ replace them with your own if you fork this repository:
 
 Ten projekt powstał na bazie kodu szablonu **`dayinji/sen-3d-resume`**
 (autor: Sen Zheng / SEN, licencja MIT na kod źródłowy) i został rozwinięty oraz
-spersonalizowany przez **in4mat** (`in4mat/sara-3d`).
+spersonalizowany przez **„Tator” a.k.a. in4mat** (`in4mat/sara-3d`).
 
 - **Kod źródłowy** (scena 3D, kamera, komponenty UI, licznik Cloudflare KV)
   jest udostępniany na licencji **MIT** z zachowaniem pełnej historii źródeł
   i praw obu autorów (szczegóły w `LICENSE`).
 - **Treści osobiste i model 3D** (`web/public/models/me.glb`, dedykacje dla
   Sary / Księżniczki Ixy oraz baśniowe kroniki w `web/src/content/works/*.md`)
-  są objęte pełnymi prawami autorskimi **© 2026 in4mat — wszelkie prawa
+  są objęte pełnymi prawami autorskimi **© 2026 „Tator” a.k.a. in4mat — wszelkie prawa
   zastrzeżone** i **nie** podlegają licencji MIT. Jeśli klonujesz to
   repozytorium, podmień te materiały na własne.
