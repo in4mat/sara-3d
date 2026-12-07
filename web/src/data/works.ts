@@ -72,7 +72,7 @@ export const WORKS: Record<Lang, WorksLang> = {
         title: 'Projekty i kulisy',
         tagline: 'Jak to powstało · Plany',
         items: [
-          { name: 'Wyprawa przez Krainę Zer i Jedynek', meta: 'Baśń z kulis · 2026', slug: 'making-of-sara-3d' },
+          { name: 'Wyprawa przez Krainę Zer i Jedynek', meta: 'Opowieść zza kulis · 2026', slug: 'making-of-sara-3d' },
           { name: 'Kolejne pomysły', meta: 'W planach', slug: 'project-2' },
         ],
         footer: 'Otwórz „Wyprawę przez Krainę Zer i Jedynek”, żeby przeczytać baśniową (i prawdziwą!) historię tej przygody',
@@ -109,7 +109,7 @@ export const WORKS: Record<Lang, WorksLang> = {
         title: 'Projects & Making Of',
         tagline: 'Behind the Scenes · Next',
         items: [
-          { name: 'Quest through the Realm of Zeros and Ones', meta: 'Fairytale · 2026', slug: 'making-of-sara-3d-en' },
+          { name: 'Quest through the Realm of Zeros and Ones', meta: 'Behind-the-Scenes Tale · 2026', slug: 'making-of-sara-3d-en' },
           { name: 'Next ideas', meta: 'Upcoming', slug: 'project-2' },
         ],
         footer: 'Open “Quest through the Realm of Zeros and Ones” to read the fairytale (and true!) story of how it was forged',
