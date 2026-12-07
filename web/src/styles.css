@@ -1280,6 +1280,9 @@ canvas {
 .wk-detail-desc {
   font-size: clamp(17px, 1.65vw, 21px);
   line-height: 1.85;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
   color: rgba(248, 244, 255, 0.9);
 }
 
@@ -1308,6 +1311,9 @@ canvas {
 }
 .wk-md p {
   margin: 0 0 1.2em;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 .wk-md a {
   color: #e9c8ff;
@@ -1324,6 +1330,9 @@ canvas {
 }
 .wk-md li {
   margin: 0.5em 0;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 .wk-md img,
 .wk-md video {
@@ -1339,6 +1348,9 @@ canvas {
   padding: 0.4em 0 0.4em 1.2em;
   border-left: 3px solid rgba(233, 200, 255, 0.55);
   font-style: italic;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
   color: rgba(233, 200, 255, 0.9);
 }
 .wk-md hr {
